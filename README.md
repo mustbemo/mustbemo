@@ -10,8 +10,8 @@ Web and native invoicing platform built solo for small businesses to manage invo
 
 - **₹2.5 Cr+ (₹25.44M)** in revenue processed
 - **2,572+** invoices created and **2,746+** estimates created
-- Reusable templates, client and payment tracking, team workspaces, and keyboard shortcuts
-- **Billie AI** — built-in assistant with MCP support, document scanning, notes-to-invoice generation, and natural-language data lookup
+- Reusable templates, client and payment tracking, analytics, and team workspaces
+- Built-in AI (**Billie**) to scan documents, turn quick notes into invoices, ask questions about your data, and connect via MCP
 
 ### Stack
 
