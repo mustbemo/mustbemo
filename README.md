@@ -1,57 +1,29 @@
-# Mohammed Danish 👋
+# Mohammed Danish
 
-Full Stack Engineer and Founder
+Software developer based in Bangalore, India. Currently building [InvoiceApp](https://www.invoiceapp.io/) and working as a Software Developer at [EcoPackables](https://www.ecopackables.com/). Previously Founding Software Developer at [Seashell](https://www.seashellpack.com/) (Oct 2023 - Feb 2026).
 
-Building [Invoiceapp.io](https://www.invoiceapp.io/), a modern billing platform.
+### InvoiceApp
 
----
+[invoiceapp.io](https://www.invoiceapp.io/) · [Live Demo](https://demo.invoiceapp.io/) · [Case Study](https://www.modanish.in/projects/invoiceapp)
 
-### 🚀 What I Do
+Web and native invoicing platform built solo for small businesses to manage invoices, estimates, clients, and payments without friction.
 
-• Build scalable web apps  
-• Design smooth and intuitive interfaces  
-• Work across frontend, backend, and infra  
-• Open to remote opportunities  
+- **₹2.5 Cr+ (₹25.44M)** in revenue processed
+- **2,572+** invoices created and **2,746+** estimates created
+- Reusable templates, client and product management, payment tracking, financial year switching, and team workspaces with roles and permissions
+- Keyboard-first workflows (command palette, shortcuts, bulk actions) and **Billie**, a built-in AI assistant for natural-language lookup, summaries, and invoice generation
+- Built with Next.js, React, React Native, Expo, TypeScript, Tailwind CSS, tRPC, React Query, Zustand, PostgreSQL, and Drizzle ORM
 
----
+### Other Projects
 
-## 🚀 Latest Projects
+- **[Upvera](https://github.com/mustbemo/upvera)** ([Live](https://upvera-app.vercel.app) · [Case Study](https://www.modanish.in/projects/upvera)) — Self-hostable serverless uptime monitoring for websites and HTTP APIs with scheduled checks, incident tracking, public status pages, and Telegram alerts.
+- **[Jobsy](https://github.com/mustbemo/Jobsy)** ([Case Study](https://www.modanish.in/projects/jobsy)) — AI-powered Chrome extension for Wellfound job listings with role insights, resume fit matching, in-page chat, and application form autofill.
+- **[Overa](https://github.com/mustbemo/overa)** ([Case Study](https://www.modanish.in/projects/overa)) — Cross-platform Tauri desktop app for tracking live cricket matches, scorecards, and ball-by-ball breakdowns with a floating widget.
 
-- 🧾 **[InvoiceApp](https://www.invoiceapp.io/)**  
-  An all-in-one invoicing platform for creating invoices and estimates, converting estimates to invoices, tracking payments, and managing clients and products. Comes with built-in analytics and AI-powered support for invoice and estimate workflows. 2,539 active invoices and 2,490 estimates, with ₹23.79 million (₹2.38 crore) in invoiced revenue and ₹18.01 million collected (75.7%).
+### Stack
 
-- 💼 **[Jobsy](https://github.com/mustbemo/jobsy)**  
-  A self-hostable Chrome extension that helps you apply to jobs faster by summarizing job descriptions, checking resume fit, autofilling forms, and answering role-related questions.
+TypeScript, JavaScript, Liquid, C/C++ · Next.js, React, React Native, Expo, Tauri, Tailwind CSS, Shopify · Node.js, Express, tRPC, PostgreSQL, MongoDB, Redis, Drizzle ORM, Prisma, React Query, Zustand · Docker, GitHub Actions, Vercel, HubSpot, GTM & GA4, Figma, Framer Motion, Three.js, Blender
 
-- 🏏 **[Overa](https://github.com/mustbemo/overa)**  
-  Track live, upcoming, and past cricket matches with detailed scores and stats. Subscribe to live matches for a floating real-time widget.
+### Links
 
-- 🌐 **[Portfolio](https://modanish.in/)**  
-  My personal portfolio with a clean UI and smooth animations using Framer Motion.
-
----
-
-### 🛠 Top Skills
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwindcss&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white)
-![Shadcn UI](https://img.shields.io/badge/Shadcn_UI-000000?style=flat)
-![Framer Motion](https://img.shields.io/badge/Framer_Motion-000000?style=flat&logo=framer)
-![Drizzle](https://img.shields.io/badge/Drizzle-000000?style=flat)
-![React Query](https://img.shields.io/badge/React_Query-000000?style=flat)
-![Zustand](https://img.shields.io/badge/Zustand-000000?style=flat)
-
----
-
-### 🤝 Connect
-
-📧 mohammeddanish.dev@gmail.com
+[Portfolio](https://www.modanish.in/) · [Resume](https://www.modanish.in/resume) · [LinkedIn](https://www.linkedin.com/in/danish027/) · [Book a Call](https://cal.com/modanish/30min) · [modanish.dev@gmail.com](mailto:modanish.dev@gmail.com)
