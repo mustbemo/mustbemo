@@ -1,6 +1,6 @@
 # Mohammed Danish
 
-Software developer based in Bangalore, India. Currently building [InvoiceApp](https://www.invoiceapp.io/) and working as a Software Developer at [EcoPackables](https://www.ecopackables.com/). Previously Founding Software Developer at [Seashell](https://www.seashellpack.com/) (Oct 2023 - Feb 2026).
+Software developer based in Bangalore, India. Currently building [InvoiceApp](https://www.invoiceapp.io/) and working as a Software Developer at [EcoPackables](https://www.ecopackables.com/). Previously Founding Software Developer at [Seashell](https://www.seashellpack.com/).
 
 ### InvoiceApp
 
@@ -10,20 +10,28 @@ Web and native invoicing platform built solo for small businesses to manage invo
 
 - **₹2.5 Cr+ (₹25.44M)** in revenue processed
 - **2,572+** invoices created and **2,746+** estimates created
-- Reusable templates, client and product management, payment tracking, financial year switching, and team workspaces with roles and permissions
-- Keyboard-first workflows (command palette, shortcuts, bulk actions) and **Billie**, a built-in AI assistant for natural-language lookup, summaries, and invoice generation
+- Reusable templates, client and payment tracking, team workspaces, keyboard shortcuts, and **Billie** (built-in AI assistant)
 - Built with Next.js, React, React Native, Expo, TypeScript, Tailwind CSS, tRPC, React Query, Zustand, PostgreSQL, and Drizzle ORM
-
-### Other Projects
-
-- **[Upvera](https://github.com/mustbemo/upvera)** ([Live](https://upvera-app.vercel.app) · [Case Study](https://www.modanish.in/projects/upvera)) — Self-hostable serverless uptime monitoring for websites and HTTP APIs with scheduled checks, incident tracking, public status pages, and Telegram alerts.
-- **[Jobsy](https://github.com/mustbemo/Jobsy)** ([Case Study](https://www.modanish.in/projects/jobsy)) — AI-powered Chrome extension for Wellfound job listings with role insights, resume fit matching, in-page chat, and application form autofill.
-- **[Overa](https://github.com/mustbemo/overa)** ([Case Study](https://www.modanish.in/projects/overa)) — Cross-platform Tauri desktop app for tracking live cricket matches, scorecards, and ball-by-ball breakdowns with a floating widget.
 
 ### Stack
 
-TypeScript, JavaScript, Liquid, C/C++ · Next.js, React, React Native, Expo, Tauri, Tailwind CSS, Shopify · Node.js, Express, tRPC, PostgreSQL, MongoDB, Redis, Drizzle ORM, Prisma, React Query, Zustand · Docker, GitHub Actions, Vercel, HubSpot, GTM & GA4, Figma, Framer Motion, Three.js, Blender
-
-### Links
-
-[Portfolio](https://www.modanish.in/) · [Resume](https://www.modanish.in/resume) · [LinkedIn](https://www.linkedin.com/in/danish027/) · [Book a Call](https://cal.com/modanish/30min) · [modanish.dev@gmail.com](mailto:modanish.dev@gmail.com)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?style=flat&logo=expo&logoColor=white)
+![Tauri](https://img.shields.io/badge/Tauri-24C8DB?style=flat&logo=tauri&logoColor=white)
+![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=flat&logo=shopify&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwindcss&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white)
+![Shadcn UI](https://img.shields.io/badge/Shadcn_UI-000000?style=flat)
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-000000?style=flat&logo=framer)
+![Drizzle ORM](https://img.shields.io/badge/Drizzle_ORM-000000?style=flat&logo=drizzle&logoColor=C5F74F)
+![React Query](https://img.shields.io/badge/React_Query-000000?style=flat&logo=reactquery&logoColor=FF4154)
+![Zustand](https://img.shields.io/badge/Zustand-000000?style=flat)
