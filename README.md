@@ -8,10 +8,11 @@ Software developer based in Bangalore, India. Currently building [InvoiceApp](ht
 
 Web and native invoicing platform built solo for small businesses to manage invoices, estimates, clients, and payments without friction.
 
-- **₹2.5 Cr+ (₹25.44M)** in revenue processed
-- **2,572+** invoices created and **2,746+** estimates created
-- Reusable templates, client and payment tracking, analytics, and team workspaces
-- Built-in AI (**Billie**) to scan documents, turn quick notes into invoices, ask questions about your data, and connect via MCP
+- **₹2.5 Cr+ (₹25.44M)** in revenue processed across **2,572+** invoices and **2,746+** estimates
+- Reusable templates, PDF export, client and payment tracking, analytics, and team workspaces
+- **MCP integration** to connect InvoiceApp directly with Claude and ChatGPT
+- **Notes & Scan** to digitize handwritten notes and scan documents straight into invoices
+- **Natural search & Billie AI** to search across your workspace, ask questions about your data, and speed up invoice workflows
 
 ### Stack
 
