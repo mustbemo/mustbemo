@@ -10,8 +10,8 @@ Web and native invoicing platform built solo for small businesses to manage invo
 
 - **₹2.5 Cr+ (₹25.44M)** in revenue processed
 - **2,572+** invoices created and **2,746+** estimates created
-- Reusable templates, client and payment tracking, team workspaces, keyboard shortcuts, and **Billie** (built-in AI assistant)
-- Built with Next.js, React, React Native, Expo, TypeScript, Tailwind CSS, tRPC, React Query, Zustand, PostgreSQL, and Drizzle ORM
+- Reusable templates, client and payment tracking, team workspaces, and keyboard shortcuts
+- **Billie AI** — built-in assistant with MCP support, document scanning, notes-to-invoice generation, and natural-language data lookup
 
 ### Stack
 
